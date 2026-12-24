@@ -1,10 +1,6 @@
 {
   "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    },
-    {
       "source": "/campus-recruit/sitemap.xml",
       "destination": "https://api-ai4recruit.onrender.com/api/public/deployment/campus-recruit/sitemap.xml"
     },
