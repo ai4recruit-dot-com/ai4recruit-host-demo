@@ -9,13 +9,13 @@
       "destination": "https://www.ai4recruit.com/campus-recruit"
     },
     {
-      "source": "/campus-recruit/:path*",
-      "destination": "https://www.ai4recruit.com/campus-recruit/:path*"
+      "source": "/campus-recruit/(.*)",
+      "destination": "https://www.ai4recruit.com/campus-recruit/$1"
     }
   ],
   "headers": [
     {
-      "source": "/campus-recruit/:path*",
+      "source": "/campus-recruit/(.*)",
       "headers": [
         {
           "key": "Permissions-Policy",
